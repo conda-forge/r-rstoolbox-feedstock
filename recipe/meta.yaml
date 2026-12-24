@@ -3,7 +3,7 @@
 
 package:
   name: r-rstoolbox
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 75dee950b54183b8ea5734400c825572d8cabd67c8c75fa4cb809ac8f781da17
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
